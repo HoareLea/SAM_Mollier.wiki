@@ -8,6 +8,7 @@ $$
 \begin{aligned}
 &\text{Where:} \\
 &c_{\text{air}} = \text{Specific heat of air} \\
+&c_{\text{air}} = \text{Specific heat of air (J/kg\cdot K)} \\
 &T_{\text{db}} = \text{Dry bulb temperature} \\
 &W_{\text{sat}} = \text{Saturation humidity ratio} \\
 &L_{\text{vap}} = \text{Latent heat of vaporization} \\
