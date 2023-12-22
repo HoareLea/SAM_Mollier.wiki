@@ -1,4 +1,8 @@
 Welcome to the SAM_Mollier wiki!
 
+The SAM_Mollier GitHub repository offers a unique tool for creating and analyzing Mollier/Psychrometric charts. It integrates advanced calculation methods in the [Query](https://github.com/HoareLea/SAM_Mollier/tree/master/SAM_Mollier/SAM.Core.Mollier/Query) section for determining thermodynamic properties. The [Create](https://github.com/HoareLea/SAM_Mollier/tree/master/SAM_Mollier/SAM.Core.Mollier/Create) section highlights capabilities for simulating processes like cooling and heating, contributing significantly to HVAC system design and thermodynamics education. Utilizing a Grasshopper interface, it provides an intuitive and interactive experience for users.
+
+For detailed information on methods and processes, visit the SAM_Mollier GitHub repository's Query and Create sections.
+
 Here you can find all the information about GH nodes
 ![SAM_GH](https://private-user-images.githubusercontent.com/26113670/292454118-14219893-7863-4525-9ff5-a87430f60136.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTEiLCJleHAiOjE3MDMyMzc5MDksIm5iZiI6MTcwMzIzNzYwOSwicGF0aCI6Ii8yNjExMzY3MC8yOTI0NTQxMTgtMTQyMTk4OTMtNzg2My00NTI1LTlmZjUtYTg3NDMwZjYwMTM2LnBuZz9YLUFtei1BbGdvcml0aG09QVdTNC1ITUFDLVNIQTI1NiZYLUFtei1DcmVkZW50aWFsPUFLSUFJV05KWUFYNENTVkVINTNBJTJGMjAyMzEyMjIlMkZ1cy1lYXN0LTElMkZzMyUyRmF3czRfcmVxdWVzdCZYLUFtei1EYXRlPTIwMjMxMjIyVDA5MzMyOVomWC1BbXotRXhwaXJlcz0zMDAmWC1BbXotU2lnbmF0dXJlPWViYTRiMWFlMzQ1ZTdkZjE0NTlhNmZhZWQ3NzRjZmMwMTlkYmNiMDQ3NWQxMTcxZTRlZDYwNzZjYzQ0NGQ1YTImWC1BbXotU2lnbmVkSGVhZGVycz1ob3N0JmFjdG9yX2lkPTAma2V5X2lkPTAmcmVwb19pZD0wIn0.uCiLdDBBYWxTaUsYahLIRjUe_mRuQane2WpPS0pvx8Y)
