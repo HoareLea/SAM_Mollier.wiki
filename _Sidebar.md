@@ -1,6 +1,6 @@
 # SAM_Mollier Wiki
 
-- [Home](wiki)
+- [Home](Home)
 - **Getting Started**
   - [Installation](Installation)
 - **Documentation**
