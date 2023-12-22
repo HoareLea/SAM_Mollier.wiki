@@ -4,8 +4,8 @@
 - **Getting Started**
   - [Installation](Installation)
 - **Documentation**
+  - [Create Point](Create-Point)
   - [Validation](Validation)
     - [Equations](Equations)
-  - [Create Point](Create-Point)
 - [Additional Resources](Additional-Resources)
 - [Contact/Support](Contact-Support)
