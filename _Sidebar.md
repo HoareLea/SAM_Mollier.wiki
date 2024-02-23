@@ -12,5 +12,12 @@
 
 # SAM_Mollier UI Wiki
 - [Home](HomeUI)
+- **Documentation**
+  - [File](File)
+  - [Edit](Edit)
+  - [View](View)
+  - [Settings](Settings)
+  - [ResetChart](ResetChart)
+  - [Help](Help)
 - **Getting Started**
   - [ShortCuts](ShortCuts)
