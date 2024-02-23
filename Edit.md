@@ -9,3 +9,10 @@
 Use Customize - to adjust start point, end point, process label and line color
 
 ![Add Process](https://private-user-images.githubusercontent.com/26113670/307304952-7b276d28-6bc7-4e76-97f5-064a58304e87.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3MDg2ODc1NTksIm5iZiI6MTcwODY4NzI1OSwicGF0aCI6Ii8yNjExMzY3MC8zMDczMDQ5NTItN2IyNzZkMjgtNmJjNy00ZTc2LTk3ZjUtMDY0YTU4MzA0ZTg3LnBuZz9YLUFtei1BbGdvcml0aG09QVdTNC1ITUFDLVNIQTI1NiZYLUFtei1DcmVkZW50aWFsPUFLSUFWQ09EWUxTQTUzUFFLNFpBJTJGMjAyNDAyMjMlMkZ1cy1lYXN0LTElMkZzMyUyRmF3czRfcmVxdWVzdCZYLUFtei1EYXRlPTIwMjQwMjIzVDExMjA1OVomWC1BbXotRXhwaXJlcz0zMDAmWC1BbXotU2lnbmF0dXJlPWQ3ZGVkMzE1Y2Q4ZWQ4NjI5OGI5NmYzNmM1ZTA4YzE2ZjAwOTE5NGU3NjY4ZTlmNWJjYTVlYmMxN2FjNmRhMjAmWC1BbXotU2lnbmVkSGVhZGVycz1ob3N0JmFjdG9yX2lkPTAma2V5X2lkPTAmcmVwb19pZD0wIn0.Sr6YYIjpt972gesixfzYYdaCfyLkjxkAeN_CvhNfdZ0)
+
+* Edit/Delete - ShortCut[Ctrl + D] This allow you to delete points or processes and edit labels and color.
+
+* Epsilon - knowing your process direction defined as dh/dx will allow you to draw on chart. After selecting epsilon click start point (click on chart) then specify epsilon (Default is 2501) direction value and then endpoint is calculated from the given Humidity Ratio value.(epsilon = 2501 follow enthalpy line)
+This is used to replicate room process or cooling if know direction is adopted from previous work. This is vary often part of Mollier Chart.
+
+* SHR - known as sensible heat ratio which is a ratio of sensible heat load to total heat load. Once selected click on chart to specify Start Point and then provide SHR value [0-1] default is 0.85. It will draw the process with grey dash line from x=0 till x= max on chart. Default value for SHR can be referenced [here](https://www.engineeringtoolbox.com/shr-sensible-heat-ratio-d_700.html)
