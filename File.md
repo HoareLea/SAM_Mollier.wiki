@@ -1,6 +1,6 @@
 ## File
 * New - create new project
-* Open - opens SAM_Mollier  .JSON project
+* Open - opens SAM_Mollier  .JSON project ..._on opening, there is an option to merge/replace. This will keep existing or replace visual settings from file._ 
 * Save - saves project as .JSON Shortcut[Cltr + S]
 * Save as ...  - allow to save Chart in various formats.  
 * Save as EMF - recommended as this is a vector format Shortcut[Cltr + E]
