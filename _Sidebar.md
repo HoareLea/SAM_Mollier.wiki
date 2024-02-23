@@ -12,4 +12,4 @@
 
 # SAM_Mollier UI Wiki
 - [Home](HomeUI)
-- **Getting Started**[ShortCuts](ShortCuts)
+- **Getting Started **[ShortCuts](ShortCuts)
