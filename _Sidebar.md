@@ -1,4 +1,4 @@
-# SAM_Mollier GH Wiki
+# SAM_Mollier Wiki
 
 - [Home](Home)
 - **Getting Started**
