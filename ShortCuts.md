@@ -2,13 +2,21 @@
 Here you find shortcuts used in UI:
 ### Switch between charts Mollier vc Psychrometric
 
-![Switch between charts](https://private-user-images.githubusercontent.com/26113670/307292325-ef141d23-d791-46f2-bcfa-821266870c20.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3MDg2ODQ1NzcsIm5iZiI6MTcwODY4NDI3NywicGF0aCI6Ii8yNjExMzY3MC8zMDcyOTIzMjUtZWYxNDFkMjMtZDc5MS00NmYyLWJjZmEtODIxMjY2ODcwYzIwLnBuZz9YLUFtei1BbGdvcml0aG09QVdTNC1ITUFDLVNIQTI1NiZYLUFtei1DcmVkZW50aWFsPUFLSUFWQ09EWUxTQTUzUFFLNFpBJTJGMjAyNDAyMjMlMkZ1cy1lYXN0LTElMkZzMyUyRmF3czRfcmVxdWVzdCZYLUFtei1EYXRlPTIwMjQwMjIzVDEwMzExN1omWC1BbXotRXhwaXJlcz0zMDAmWC1BbXotU2lnbmF0dXJlPWFjODZkZmI5MjFlYmE3ZWJhMWQzNjYwN2IwMTg3ODhhNGZiY2ZhNjBiNzdiNWU5NmMyOWNjM2Q1MmY2ODFkZGYmWC1BbXotU2lnbmVkSGVhZGVycz1ob3N0JmFjdG9yX2lkPTAma2V5X2lkPTAmcmVwb19pZD0wIn0._U5oWZdsFUVnTcQEaFwFi_oMD-h0rbpPfTLD2zZJUpA)
+* for Mollier Diagram use **Ctrl+ M**
+* use Psychrometric Chart use **Ctrl + P**
 
 ***
 
 ### Print
-* Save - as JSON file with all view settings, format that can be also imported in GH 
-* Save as [EMF format](https://en.wikipedia.org/wiki/Windows_Metafile#Implementations) -> Vector graphics
+* Save - as JSON file with all view settings, format that can be also imported in GH **Ctrl+ S**
+* Save as [EMF format](https://en.wikipedia.org/wiki/Windows_Metafile#Implementations) -> Vector graphics **Ctrl+ E**
 
-![Print Shortcuts](https://private-user-images.githubusercontent.com/26113670/307295213-fdbb40fb-723b-4268-905c-bb64af0b6399.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3MDg2ODUyNDIsIm5iZiI6MTcwODY4NDk0MiwicGF0aCI6Ii8yNjExMzY3MC8zMDcyOTUyMTMtZmRiYjQwZmItNzIzYi00MjY4LTkwNWMtYmI2NGFmMGI2Mzk5LnBuZz9YLUFtei1BbGdvcml0aG09QVdTNC1ITUFDLVNIQTI1NiZYLUFtei1DcmVkZW50aWFsPUFLSUFWQ09EWUxTQTUzUFFLNFpBJTJGMjAyNDAyMjMlMkZ1cy1lYXN0LTElMkZzMyUyRmF3czRfcmVxdWVzdCZYLUFtei1EYXRlPTIwMjQwMjIzVDEwNDIyMlomWC1BbXotRXhwaXJlcz0zMDAmWC1BbXotU2lnbmF0dXJlPTZhZmRmYjViYTcyOWNjMWVhOTdiMjUyYzQ0ZDhhOWZhYjcxOThjZjUxYmUyZjg1MTQ5MjhmMDU3MDczNDA1YWMmWC1BbXotU2lnbmVkSGVhZGVycz1ob3N0JmFjdG9yX2lkPTAma2V5X2lkPTAmcmVwb19pZD0wIn0.8Z5BtkOq8DFMSYxizTaw5G0o4yRYWLf85lumdTYIRTs)
+***
+
+### Edit
+* Add P**o**int  **Ctrl+ O**
+* Add P**r**ocess **Ctrl+ R**
+* Edit/Delete Point/Process **Ctrl+ D**
+
+
 
