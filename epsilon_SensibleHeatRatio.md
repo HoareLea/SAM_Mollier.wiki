@@ -36,6 +36,6 @@ Latent Heat Gain = w × r_0
 Where:
 
 - `w`: Represents the moisture gain, indicating the rate at which water vapor is introduced into the air. It's quantified in kilograms per second (kg/s).
-- `r_0`: Stands for the Latent Heat of Vaporization of water. This value is essential for understanding the energy required to effect a phase change in water at a given temperature and pressure. 
+- `r_0`: Stands for the Latent Heat of Vaporization of water. This value is essential for understanding the energy required to effect a phase change in water at a given temperature and pressure.  2501 [kJ/kg] at temparture 0 degC
 
 In the realm of HVAC and building systems design, accurately calculating the Latent Heat Gain is imperative for effective humidity control and maintaining indoor air quality.
