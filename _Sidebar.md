@@ -4,9 +4,9 @@
 - **Getting Started**
   - [Installation](Installation)
 - **Documentation**
-  - [Create Point](Create-Point)
-  -[epsilon/SensibleHeatRatio](epsilon_SensibleHeatRatio)
-  - [Validation](Validation)
+  - [Create Point](Create-Point) 
+  - [epsilon/SensibleHeatRatio](epsilon_SensibleHeatRatio) 
+  - [Validation](Validation) 
     - [Equations](Equations)
 - [Additional Resources](Additional-Resources)
 - [Contact/Support](Contact-Support)
