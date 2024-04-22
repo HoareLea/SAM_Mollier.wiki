@@ -30,12 +30,22 @@ SHR = Sensible Gain / (Sensible Gain + Latent Gain)
 
 Latent Heat Gain is a crucial factor in HVAC systems, representing the energy associated with the phase change of water from liquid to vapor. This energy transfer can be quantified using the formula:
 
-Latent Heat Gain = w × r_0
-
+Latent Heat Gain = w × r_0 + c_p,W * (t-t_ref)
 
 Where:
 
 - `w`: Represents the moisture gain, indicating the rate at which water vapor is introduced into the air. It's quantified in kilograms per second (kg/s).
 - `r_0`: Stands for the Latent Heat of Vaporization of water. This value is essential for understanding the energy required to effect a phase change in water at a given temperature and pressure.  2501 [kJ/kg] at temparture 0 degC
+- `c_p,W`: Represents Specific Heat Capacity of Water Vapor [kJ/kg°C]
+- `t`: Represents actual temperature of the air [°C]
+- `t_ref`: Represents baseline temperature used to define the standard conditions - commonly, this is 0°C,
 
 In the realm of HVAC and building systems design, accurately calculating the Latent Heat Gain is imperative for effective humidity control and maintaining indoor air quality.
+
+$$
+SHR=1-\frac{r_0+c_{p,W}\cdot\left(t-t_{\mathrm{ref}}\right)}{\epsilon}
+$$
+
+$$
+\epsilon=\frac{r_0+c_{p,W}\cdot\left(t-t_{\mathrm{ref}}\right)}{1-SHR}
+$$
